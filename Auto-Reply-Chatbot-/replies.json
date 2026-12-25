@@ -1,0 +1,14 @@
+{
+  "rules": [
+    { "words": ["hi", "hello", "hey", "namaste", "नमस्ते"], "replies": ["Hello! How are you?", "Hey! Kya haal hai?"] },
+    { "words": ["how are you", "kaise ho", "kya haal"], "replies": ["I am good, thanks! And you?", "Badhiya! Tum batao?"] },
+    { "words": ["your name", "who are you", "tumhara naam", "kaun ho"], "replies": ["I am an auto reply chatbot."] },
+    { "words": ["time", "kitne baje"], "replies": ["It is {time} now."] },
+    { "words": ["date", "today", "aaj"], "replies": ["Today is {date}."] },
+    { "words": ["busy", "free", "call me"], "replies": ["I can't talk right now. I will message you soon."] },
+    { "words": ["thanks", "thank you", "shukriya", "dhanyavad"], "replies": ["You are welcome!", "Koi baat nahi!"] },
+    { "words": ["help"], "replies": ["Try: hello, how are you, what time is it, what is the date, bye."] },
+    { "words": ["bye", "good night", "alvida"], "replies": ["Bye! See you soon.", "Alvida!"] }
+  ],
+  "unknown": ["Sorry, I don't know that yet. Type help to see what I can answer.", "Hmm, I didn't get that. Type help."]
+}
